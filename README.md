@@ -1,6 +1,36 @@
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Balbir Yadav. Software engineer building AI tools and teaching system design.">
+</p>
 
-#### ![](https://komarev.com/ghpvc/?username=yadavbalbir&color=green)
-### Welcome
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build tools that make engineering visible. I'm a software engineer. After work, I build open-source tools that make engineering easy to see: a studio that turns system design into short videos, an interview coach that runs inside Claude, and reusable agent skills. I explain system design and AI tools in short videos on Instagram and YouTube. Right now: building motion-studio and writing Claude skills.">
+</p>
 
+<p align="center">
+  <a href="https://www.instagram.com/sudoengineer.ai/"><img src="assets/link-instagram.svg" width="32%" alt="Instagram @sudoengineer.ai"></a>
+  <a href="https://www.youtube.com/@sudoengineer"><img src="assets/link-youtube.svg" width="32%" alt="YouTube @sudoengineer"></a>
+  <a href="https://github.com/Yadavbalbir/sudoengineer-resources"><img src="assets/link-guides.svg" width="32%" alt="Free guides: sudoengineer-resources"></a>
+</p>
 
-<img src = "https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"><img src = "https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white"><img src = "https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white"><img src = "https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white"><img src = "https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white"><img src = "https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"><img src = "https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"><img src = "https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"><img src = "https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"><img src = "https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white"><img src = "https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"><img src = "https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"><img src = "https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"><img src = "https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"><img src = "https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white"><img src = "https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white"> <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green"> <img src="https://img.shields.io/badge/django%20rest-ff1709?style=for-the-badge&logo=django&logoColor=white">  <img src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black">  <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white">  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white">  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">  
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Yadavbalbir/motion-studio"><img src="assets/project-motion-studio.svg" width="49%" alt="motion-studio: open-source studio that turns system design into short videos, with narration and captions. TypeScript."></a>
+  <a href="https://github.com/Yadavbalbir/interview-coach"><img src="assets/project-interview-coach.svg" width="49%" alt="interview-coach: a Claude skill that runs your interview prep, with a roadmap, visual lessons and scored mock interviews."></a>
+  <a href="https://github.com/Yadavbalbir/agent-tools"><img src="assets/project-agent-tools.svg" width="49%" alt="agent-tools: reusable agent skills for Claude and other AI coding tools. Python."></a>
+  <a href="https://github.com/Yadavbalbir/sudoengineer-resources"><img src="assets/project-sudoengineer-resources.svg" width="49%" alt="sudoengineer-resources: free guides from my videos on RAG, GSAP, Claude skills, interview prep and resumes."></a>
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: TypeScript, Python, React, Next.js, Node.js, Django, Flask, Docker, Azure, PostgreSQL, MySQL, Firebase">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Yadavbalbir's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Yadavbalbir's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
